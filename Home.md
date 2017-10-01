@@ -1,4 +1,4 @@
-Bievnenu sur le wiki du site web de Warm Bench!
+Bievenu sur le wiki du site web de Warm Bench!
 
 # Liens utiles
 
