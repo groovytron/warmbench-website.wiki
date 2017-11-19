@@ -1,6 +1,8 @@
 ## Premières idées de design
 
-TODO: ajouter les images du Google Drive
+[[https://github.com/groovytron/warmbench-website/blob/develop/doc/mockup/homepage.jpg|alt=page d'accueil]]
+
+[[https://github.com/groovytron/warmbench-website/blob/develop/doc/mockup/merchandising.jpg|alt=merchandising]]
 
 - Ajouter les icônes de Facebook, Soundcloud & Cie dans la bannière.
 
